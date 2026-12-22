@@ -4,6 +4,7 @@
 afat/
 build/
 obj/
+TMessagesProj/vmp
 TMessagesProj/jni/colorado
 TMessagesProj/jni/security
 /TMessagesProj/src/main/java/uz/unnarsx/cherrygram/Extra.kt
